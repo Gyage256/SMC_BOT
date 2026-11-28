@@ -920,3 +920,14 @@
 2026-11-28 12:46:09 CLOSED short BNB-USDT kucoin [SMC-CHoCH] R=-1.0
 2026-11-28 12:46:09 CLOSED short LTC-USDT kucoin [SMC-CHoCH] R=+3.0
 2026-11-28 12:46:09 paper: 287 closed, win 18%, total -74.3R, 4 open | A+ only: 10 trades, -2.0R
+2026-11-28 20:37:28 bot started (paper mode, no real orders)
+2026-11-28 20:37:34 SIGNAL SHORT HYPE-USDT okx 15m [PA] entry 62.557 SL 62.7422 TP 62.0013
+2026-11-28 20:37:39 SIGNAL SHORT XMR-USDT kucoin 15m [PA] entry 423.82 SL 439.116 TP 377.931
+2026-11-28 20:37:49 SIGNAL SHORT SOL_USDT gate 15m [PA] entry 70.53 SL 70.6484 TP 70.1747
+2026-11-28 20:37:55 SIGNAL LONG AAVE_USDT gate 1h [DEMAND] entry 92.01 SL 90.4095 TP 96.8115
+2026-11-28 20:38:01 [bybit] no data (network/geo-block?)
+2026-11-28 20:38:07 [binance] no data (network/geo-block?)
+2026-11-28 20:38:08 CLOSED short XRP-USDT okx [PA] R=+3.0
+2026-11-28 20:38:08 CLOSED short TRUMP-USDT okx [PA] R=+3.0
+2026-11-28 20:38:08 CLOSED long EVAA_USDT gate [PA] R=+3.0
+2026-11-28 20:38:08 paper: 290 closed, win 19%, total -65.3R, 5 open | A+ only: 10 trades, -2.0R
