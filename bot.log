@@ -941,3 +941,13 @@
 2026-11-29 01:40:18 CLOSED short XMR-USDT kucoin [PA] R=-1.0
 2026-11-29 01:40:18 CLOSED short SOL_USDT gate [PA] R=+3.0
 2026-11-29 01:40:19 paper: 293 closed, win 19%, total -64.3R, 5 open | A+ only: 10 trades, -2.0R
+2026-11-29 09:28:16 bot started (paper mode, no real orders)
+2026-11-29 09:28:21 SIGNAL SHORT WLFI-USDT okx 1h [PA] entry 0.01712 SL 0.0176816 TP 0.0154351
+2026-11-29 09:28:35 SIGNAL LONG PIEVERSE-USDT kucoin 1h [SMC-CHoCH] entry 3.8209 SL 3.71017 TP 4.15308
+2026-11-29 09:28:56 [bybit] no data (network/geo-block?)
+2026-11-29 09:29:02 [binance] no data (network/geo-block?)
+2026-11-29 09:29:02 CLOSED short AAVE_USDT gate [PA] R=+3.0
+2026-11-29 09:29:03 CLOSED long AAVE_USDT gate [DEMAND] R=-1.0
+2026-11-29 09:29:03 CLOSED long ZEC-USDT okx [SMC-CHoCH] R=+3.0
+2026-11-29 09:29:03 CLOSED long USD1-USDT kucoin [DEMAND+PA] R=+3.0
+2026-11-29 09:29:04 paper: 297 closed, win 20%, total -56.3R, 3 open | A+ only: 11 trades, +1.0R
