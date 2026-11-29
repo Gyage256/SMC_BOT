@@ -951,3 +951,12 @@
 2026-11-29 09:29:03 CLOSED long ZEC-USDT okx [SMC-CHoCH] R=+3.0
 2026-11-29 09:29:03 CLOSED long USD1-USDT kucoin [DEMAND+PA] R=+3.0
 2026-11-29 09:29:04 paper: 297 closed, win 20%, total -56.3R, 3 open | A+ only: 11 trades, +1.0R
+2026-11-29 18:11:40 bot started (paper mode, no real orders)
+2026-11-29 18:11:41 SIGNAL SHORT BTC-USDT okx 15m [SMC-CHoCH] entry 60065.9 SL 60267.1 TP 59462.2
+2026-11-29 18:11:45 SIGNAL SHORT HYPE-USDT okx 1h [SUPPLY] entry 66.028 SL 66.6976 TP 64.0191
+2026-11-29 18:11:46 SIGNAL SHORT PEPE-USDT okx 15m [SMC-CHoCH] entry 3.502e-06 SL 3.52294e-06 TP 3.43918e-06
+2026-11-29 18:11:47 SIGNAL LONG PEPE-USDT okx 1h [PA] entry 3.502e-06 SL 3.45466e-06 TP 3.64403e-06
+2026-11-29 18:12:02 SIGNAL LONG BNB-USDT kucoin 1h [PA] entry 554.2 SL 551.378 TP 562.667
+2026-11-29 18:12:22 [bybit] no data (network/geo-block?)
+2026-11-29 18:12:28 [binance] no data (network/geo-block?)
+2026-11-29 18:12:29 paper: 297 closed, win 20%, total -56.3R, 8 open | A+ only: 11 trades, +1.0R
