@@ -960,3 +960,18 @@
 2026-11-29 18:12:22 [bybit] no data (network/geo-block?)
 2026-11-29 18:12:28 [binance] no data (network/geo-block?)
 2026-11-29 18:12:29 paper: 297 closed, win 20%, total -56.3R, 8 open | A+ only: 11 trades, +1.0R
+2026-11-30 00:27:27 bot started (paper mode, no real orders)
+2026-11-30 00:27:28 SIGNAL A+ LONG BTC-USDT okx 1h [SMC-CHoCH+PA] entry 60009 SL 58637.2 TP 64124.5
+2026-11-30 00:27:34 SIGNAL LONG DOGE-USDT okx 1h [PA] entry 0.05752 SL 0.0560971 TP 0.0617886
+2026-11-30 00:27:42 SIGNAL SHORT ELSA-USDT kucoin 15m [SMC-BOS] entry 0.11449 SL 0.114819 TP 0.113504
+2026-11-30 00:27:43 SIGNAL SHORT XMR-USDT kucoin 15m [PA] entry 414.07 SL 426.381 TP 377.136
+2026-11-30 00:27:53 SIGNAL SHORT ZEC_USDT gate 15m [SMC-CHoCH] entry 756.9 SL 759.111 TP 750.268
+2026-11-30 00:28:04 [bybit] no data (network/geo-block?)
+2026-11-30 00:28:10 [binance] no data (network/geo-block?)
+2026-11-30 00:28:11 CLOSED short WLFI-USDT okx [PA] R=+3.0
+2026-11-30 00:28:11 CLOSED short BTC-USDT okx [SMC-CHoCH] R=-1.0
+2026-11-30 00:28:11 CLOSED short HYPE-USDT okx [SUPPLY] R=-1.0
+2026-11-30 00:28:11 CLOSED short PEPE-USDT okx [SMC-CHoCH] R=-1.0
+2026-11-30 00:28:11 CLOSED long PEPE-USDT okx [PA] R=-1.0
+2026-11-30 00:28:12 CLOSED long BNB-USDT kucoin [PA] R=-1.0
+2026-11-30 00:28:12 paper: 303 closed, win 20%, total -58.3R, 7 open | A+ only: 11 trades, +1.0R
