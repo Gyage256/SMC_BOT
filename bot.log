@@ -984,3 +984,12 @@
 2026-11-30 08:55:34 CLOSED short ELSA-USDT kucoin [SMC-BOS] R=-1.0
 2026-11-30 08:55:35 CLOSED short ZEC_USDT gate [SMC-CHoCH] R=+3.0
 2026-11-30 08:55:35 paper: 306 closed, win 20%, total -57.3R, 6 open | A+ only: 11 trades, +1.0R
+2026-11-30 22:03:55 bot started (paper mode, no real orders)
+2026-11-30 22:03:57 SIGNAL SHORT BTC-USDT okx 15m [SMC-BOS] entry 59018.1 SL 59128.5 TP 58686.8
+2026-11-30 22:04:05 SIGNAL LONG XNVDA-USDT okx 1h [SMC-CHoCH] entry 151.81 SL 150.343 TP 156.212
+2026-11-30 22:04:40 [bybit] no data (network/geo-block?)
+2026-11-30 22:04:47 [binance] no data (network/geo-block?)
+2026-11-30 22:04:47 CLOSED long BTC-USDT okx [SMC-CHoCH+PA] R=-1.0
+2026-11-30 22:04:48 CLOSED short WLFI-USDT okx [PA] R=-1.0
+2026-11-30 22:04:48 CLOSED short SOL-USDT kucoin [PA] R=-1.0
+2026-11-30 22:04:48 paper: 309 closed, win 20%, total -60.3R, 5 open | A+ only: 12 trades, +0.0R
