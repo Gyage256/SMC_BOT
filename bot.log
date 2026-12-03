@@ -1014,3 +1014,23 @@
 2026-12-02 08:19:53 [binance] no data (network/geo-block?)
 2026-12-02 08:19:53 CLOSED long XNVDA-USDT okx [SMC-CHoCH] R=+3.0
 2026-12-02 08:19:56 paper: 311 closed, win 20%, total -58.3R, 14 open | A+ only: 12 trades, +0.0R
+2026-12-03 10:24:09 bot started (paper mode, no real orders)
+2026-12-03 10:24:14 SIGNAL SHORT NEAR-USDT okx 15m [SMC-CHoCH] entry 3.099 SL 3.1781 TP 2.8617
+2026-12-03 10:24:21 SIGNAL SHORT EVAA-USDT kucoin 15m [SMC-BOS] entry 10.446 SL 11.0071 TP 8.76271
+2026-12-03 10:24:25 SIGNAL SHORT DOT-USDT kucoin 1h [PA] entry 0.6114 SL 0.647642 TP 0.502674
+2026-12-03 10:24:42 [bybit] no data (network/geo-block?)
+2026-12-03 10:24:48 [binance] no data (network/geo-block?)
+2026-12-03 10:24:48 CLOSED short AKE_USDT gate [PA] R=+1.883
+2026-12-03 10:24:48 CLOSED long DOGE-USDT okx [PA] R=-1.0
+2026-12-03 10:24:49 CLOSED long BTC-USDT okx [PA] R=-1.0
+2026-12-03 10:24:49 CLOSED short TRUMP-USDT okx [PA] R=+3.0
+2026-12-03 10:24:49 CLOSED short XRP-USDT okx [SUPPLY] R=+3.0
+2026-12-03 10:24:49 CLOSED short WLFI-USDT okx [PA] R=+3.0
+2026-12-03 10:24:49 CLOSED long ELSA-USDT kucoin [SMC-BOS] R=+3.0
+2026-12-03 10:24:49 CLOSED short PEPE-USDT kucoin [SUPPLY] R=+3.0
+2026-12-03 10:24:49 CLOSED long DOT-USDT kucoin [PA] R=-1.0
+2026-12-03 10:24:50 CLOSED short HYPE_USDT gate [PA] R=+3.0
+2026-12-03 10:24:50 CLOSED long HYPE_USDT gate [PA] R=-1.0
+2026-12-03 10:24:50 CLOSED short ZEC_USDT gate [PA] R=+3.0
+2026-12-03 10:24:50 CLOSED short LINK_USDT gate [SUPPLY] R=+3.0
+2026-12-03 10:24:50 paper: 324 closed, win 22%, total -36.4R, 4 open | A+ only: 12 trades, +0.0R
