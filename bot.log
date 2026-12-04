@@ -1049,3 +1049,14 @@
 2026-12-04 07:14:02 CLOSED short EVAA-USDT kucoin [SMC-BOS] R=+3.0
 2026-12-04 07:14:02 CLOSED short DOT-USDT kucoin [PA] R=-1.0
 2026-12-04 07:14:04 paper: 327 closed, win 22%, total -35.4R, 9 open | A+ only: 12 trades, +0.0R
+2026-12-04 16:04:23 bot started (paper mode, no real orders)
+2026-12-04 16:04:56 [bybit] no data (network/geo-block?)
+2026-12-04 16:05:02 [binance] no data (network/geo-block?)
+2026-12-04 16:05:02 CLOSED long SOL-USDT okx [DEMAND] R=-1.0
+2026-12-04 16:05:02 CLOSED long HYPE-USDT okx [DEMAND] R=+3.0
+2026-12-04 16:05:03 CLOSED long NEAR-USDT okx [DEMAND] R=-1.0
+2026-12-04 16:05:03 CLOSED long DOGE-USDT okx [DEMAND] R=-1.0
+2026-12-04 16:05:03 CLOSED long RLUSD-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-04 16:05:03 CLOSED long PEPE-USDT okx [DEMAND] R=-1.0
+2026-12-04 16:05:03 CLOSED long SUI-USDT kucoin [DEMAND] R=-1.0
+2026-12-04 16:05:03 paper: 334 closed, win 22%, total -38.4R, 2 open | A+ only: 12 trades, +0.0R
