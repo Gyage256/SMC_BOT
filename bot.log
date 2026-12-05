@@ -1075,3 +1075,10 @@
 2026-12-05 04:29:39 CLOSED short ZEC-USDT okx [PA] R=-1.0
 2026-12-05 04:29:39 CLOSED long ZEC-USDT okx [SMC-BOS] R=-1.0
 2026-12-05 04:29:39 paper: 337 closed, win 22%, total -37.4R, 3 open | A+ only: 12 trades, +0.0R
+2026-12-05 13:40:08 bot started (paper mode, no real orders)
+2026-12-05 13:40:37 SIGNAL SHORT PEPE_USDT gate 15m [SMC-CHoCH] entry 2.734e-06 SL 2.77521e-06 TP 2.61036e-06
+2026-12-05 13:40:44 [bybit] no data (network/geo-block?)
+2026-12-05 13:40:50 [binance] no data (network/geo-block?)
+2026-12-05 13:40:51 CLOSED long SOL-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-05 13:40:51 CLOSED long DOT-USDT kucoin [SMC-CHoCH] R=-1.0
+2026-12-05 13:40:51 paper: 339 closed, win 22%, total -39.4R, 2 open | A+ only: 12 trades, +0.0R
