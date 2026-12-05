@@ -1082,3 +1082,11 @@
 2026-12-05 13:40:51 CLOSED long SOL-USDT okx [SMC-CHoCH] R=-1.0
 2026-12-05 13:40:51 CLOSED long DOT-USDT kucoin [SMC-CHoCH] R=-1.0
 2026-12-05 13:40:51 paper: 339 closed, win 22%, total -39.4R, 2 open | A+ only: 12 trades, +0.0R
+2026-12-05 21:31:51 bot started (paper mode, no real orders)
+2026-12-05 21:31:55 SIGNAL LONG DOGE-USDT okx 15m [SMC-BOS] entry 0.04467 SL 0.0440169 TP 0.0466294
+2026-12-05 21:31:56 SIGNAL SHORT HYPE-USDT okx 1h [PA] entry 59.112 SL 60.3476 TP 55.4052
+2026-12-05 21:32:06 SIGNAL SHORT EVAA-USDT kucoin 1h [SMC-BOS] entry 0.5286 SL 0.620679 TP 0.252364
+2026-12-05 21:32:31 [bybit] no data (network/geo-block?)
+2026-12-05 21:32:37 [binance] no data (network/geo-block?)
+2026-12-05 21:32:37 CLOSED short PEPE_USDT gate [SMC-CHoCH] R=-1.0
+2026-12-05 21:32:38 paper: 340 closed, win 22%, total -40.4R, 4 open | A+ only: 12 trades, +0.0R
