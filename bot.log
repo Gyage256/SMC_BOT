@@ -1090,3 +1090,12 @@
 2026-12-05 21:32:37 [binance] no data (network/geo-block?)
 2026-12-05 21:32:37 CLOSED short PEPE_USDT gate [SMC-CHoCH] R=-1.0
 2026-12-05 21:32:38 paper: 340 closed, win 22%, total -40.4R, 4 open | A+ only: 12 trades, +0.0R
+2026-12-06 02:43:53 bot started (paper mode, no real orders)
+2026-12-06 02:43:57 SIGNAL SHORT ZEC-USDT okx 1h [PA] entry 826.02 SL 850.246 TP 753.343
+2026-12-06 02:44:13 SIGNAL LONG SUI-USDT kucoin 15m [SMC-BOS] entry 0.5674 SL 0.564926 TP 0.574823
+2026-12-06 02:44:27 SIGNAL SHORT MNT_USDT gate 15m [PA] entry 0.2646 SL 0.267731 TP 0.255208
+2026-12-06 02:44:34 [bybit] no data (network/geo-block?)
+2026-12-06 02:44:41 [binance] no data (network/geo-block?)
+2026-12-06 02:44:41 CLOSED long DOGE-USDT okx [SMC-BOS] R=-1.0
+2026-12-06 02:44:41 CLOSED short HYPE-USDT okx [PA] R=-1.0
+2026-12-06 02:44:42 paper: 342 closed, win 22%, total -42.4R, 5 open | A+ only: 12 trades, +0.0R
