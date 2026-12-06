@@ -1107,3 +1107,10 @@
 2026-12-06 10:58:19 CLOSED long SUI-USDT kucoin [SMC-BOS] R=-1.0
 2026-12-06 10:58:19 CLOSED short MNT_USDT gate [PA] R=-1.0
 2026-12-06 10:58:19 paper: 345 closed, win 22%, total -41.4R, 3 open | A+ only: 12 trades, +0.0R
+2026-12-06 19:09:17 bot started (paper mode, no real orders)
+2026-12-06 19:09:35 SIGNAL LONG SUI-USDT kucoin 15m [PA] entry 0.5899 SL 0.587214 TP 0.597959
+2026-12-06 19:09:47 SIGNAL LONG HYPE_USDT gate 1h [PA] entry 62.43 SL 61.2596 TP 65.9411
+2026-12-06 19:09:58 [bybit] no data (network/geo-block?)
+2026-12-06 19:10:05 [binance] no data (network/geo-block?)
+2026-12-06 19:10:05 CLOSED short ZEC-USDT okx [PA] R=-1.0
+2026-12-06 19:10:06 paper: 346 closed, win 22%, total -42.4R, 4 open | A+ only: 12 trades, +0.0R
