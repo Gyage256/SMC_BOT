@@ -1114,3 +1114,9 @@
 2026-12-06 19:10:05 [binance] no data (network/geo-block?)
 2026-12-06 19:10:05 CLOSED short ZEC-USDT okx [PA] R=-1.0
 2026-12-06 19:10:06 paper: 346 closed, win 22%, total -42.4R, 4 open | A+ only: 12 trades, +0.0R
+2026-12-07 01:12:24 bot started (paper mode, no real orders)
+2026-12-07 01:12:43 SIGNAL SHORT DOT-USDT kucoin 1h [SMC-CHoCH] entry 0.5213 SL 0.530298 TP 0.494306
+2026-12-07 01:13:03 [bybit] no data (network/geo-block?)
+2026-12-07 01:13:10 [binance] no data (network/geo-block?)
+2026-12-07 01:13:10 CLOSED long SUI-USDT kucoin [PA] R=-1.0
+2026-12-07 01:13:10 paper: 347 closed, win 22%, total -43.4R, 4 open | A+ only: 12 trades, +0.0R
