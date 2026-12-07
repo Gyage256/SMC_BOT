@@ -1132,3 +1132,17 @@
 2026-12-07 09:56:58 [binance] no data (network/geo-block?)
 2026-12-07 09:56:58 CLOSED long HYPE_USDT gate [PA] R=-1.0
 2026-12-07 09:57:00 paper: 348 closed, win 22%, total -44.4R, 10 open | A+ only: 12 trades, +0.0R
+2026-12-07 23:41:03 bot started (paper mode, no real orders)
+2026-12-07 23:41:12 SIGNAL SHORT PEPE-USDT okx 15m [SMC-CHoCH] entry 3.647e-06 SL 3.66225e-06 TP 3.60126e-06
+2026-12-07 23:41:13 SIGNAL SHORT XNVDA-USDT okx 15m [PA] entry 131.07 SL 131.321 TP 130.317
+2026-12-07 23:41:42 [bybit] no data (network/geo-block?)
+2026-12-07 23:41:48 [binance] no data (network/geo-block?)
+2026-12-07 23:41:48 CLOSED short DOT-USDT kucoin [SMC-CHoCH] R=-1.0
+2026-12-07 23:41:49 CLOSED long BTC-USDT okx [SMC-BOS] R=-1.0
+2026-12-07 23:41:49 CLOSED short ZEC-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-07 23:41:49 CLOSED short RLUSD-USDT okx [SUPPLY] R=-1.0
+2026-12-07 23:41:49 CLOSED long PEPE-USDT okx [SMC-BOS] R=-1.0
+2026-12-07 23:41:49 CLOSED short NEAR-USDT okx [PA] R=-1.0
+2026-12-07 23:41:49 CLOSED long BNB_USDT gate [SMC-BOS] R=-1.0
+2026-12-07 23:41:50 CLOSED short EVAA_USDT gate [PA] R=-1.0
+2026-12-07 23:41:50 paper: 356 closed, win 21%, total -52.4R, 4 open | A+ only: 12 trades, +0.0R
