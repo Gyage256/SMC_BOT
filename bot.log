@@ -1160,3 +1160,18 @@
 2026-12-08 08:40:17 CLOSED short PEPE-USDT okx [SMC-CHoCH] R=+3.0
 2026-12-08 08:40:17 CLOSED short XNVDA-USDT okx [PA] R=+3.0
 2026-12-08 08:40:19 paper: 358 closed, win 22%, total -46.4R, 10 open | A+ only: 12 trades, +0.0R
+2026-12-08 20:53:06 bot started (paper mode, no real orders)
+2026-12-08 20:53:08 SIGNAL SHORT SOL-USDT okx 1h [PA] entry 60.02 SL 60.8859 TP 57.4224
+2026-12-08 20:53:13 SIGNAL LONG PEPE-USDT okx 1h [SMC-BOS] entry 3.7453e-06 SL 3.65927e-06 TP 4.00339e-06
+2026-12-08 20:53:38 [bybit] no data (network/geo-block?)
+2026-12-08 20:53:44 [binance] no data (network/geo-block?)
+2026-12-08 20:53:44 CLOSED long OKB-USDT okx [SMC-CHoCH] R=+3.0
+2026-12-08 20:53:44 CLOSED short XRP-USDT okx [PA] R=-1.0
+2026-12-08 20:53:44 CLOSED long HYPE-USDT okx [SMC-BOS] R=+3.0
+2026-12-08 20:53:44 CLOSED long DOGE-USDT okx [PA] R=-1.0
+2026-12-08 20:53:44 CLOSED long SUI-USDT kucoin [SMC-BOS] R=-1.0
+2026-12-08 20:53:44 CLOSED short DOGE-USDT kucoin [PA] R=-1.0
+2026-12-08 20:53:45 CLOSED short PIEVERSE-USDT kucoin [PA] R=-1.0
+2026-12-08 20:53:45 CLOSED short ETH_USDT gate [PA] R=-1.0
+2026-12-08 20:53:45 CLOSED short BNB_USDT gate [PA] R=-1.0
+2026-12-08 20:53:45 paper: 367 closed, win 22%, total -47.4R, 3 open | A+ only: 12 trades, +0.0R
