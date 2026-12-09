@@ -1185,3 +1185,18 @@
 2026-12-09 05:22:21 [binance] no data (network/geo-block?)
 2026-12-09 05:22:22 CLOSED long PEPE-USDT okx [SMC-BOS] R=-1.0
 2026-12-09 05:22:22 paper: 368 closed, win 22%, total -48.4R, 7 open | A+ only: 12 trades, +0.0R
+2026-12-09 19:16:53 bot started (paper mode, no real orders)
+2026-12-09 19:16:53 SIGNAL LONG BTC-USDT okx 15m [DEMAND] entry 49644.7 SL 49349.8 TP 50529.5
+2026-12-09 19:16:54 SIGNAL LONG ETH-USDT okx 15m [DEMAND] entry 1479.26 SL 1471.47 TP 1502.64
+2026-12-09 19:16:55 SIGNAL LONG SOL-USDT okx 15m [DEMAND] entry 61.16 SL 60.8271 TP 62.1586
+2026-12-09 19:17:10 SIGNAL LONG ELSA-USDT kucoin 15m [SMC-CHoCH] entry 0.10541 SL 0.103108 TP 0.112317
+2026-12-09 19:17:23 SIGNAL SHORT ZETA_USDT gate 15m [SMC-BOS] entry 0.03136 SL 0.0331333 TP 0.0260401
+2026-12-09 19:17:31 [bybit] no data (network/geo-block?)
+2026-12-09 19:17:37 [binance] no data (network/geo-block?)
+2026-12-09 19:17:38 CLOSED short SOL-USDT okx [PA] R=-1.0
+2026-12-09 19:17:38 CLOSED short HYPE-USDT okx [PA] R=-1.0
+2026-12-09 19:17:38 CLOSED short NEAR-USDT okx [PA] R=-1.0
+2026-12-09 19:17:38 CLOSED short PEPE-USDT okx [PA] R=-1.0
+2026-12-09 19:17:38 CLOSED short ETH_USDT gate [PA] R=-1.0
+2026-12-09 19:17:39 CLOSED short ENA_USDT gate [SMC-BOS] R=+3.0
+2026-12-09 19:17:40 paper: 374 closed, win 22%, total -50.4R, 6 open | A+ only: 12 trades, +0.0R
