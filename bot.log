@@ -1282,3 +1282,15 @@
 2026-12-13 14:23:49 [binance] no data (network/geo-block?)
 2026-12-13 14:23:49 CLOSED short XRP-USDT okx [SMC-CHoCH] R=-1.0
 2026-12-13 14:23:50 paper: 404 closed, win 23%, total -40.4R, 4 open | A+ only: 12 trades, +0.0R
+2026-12-14 05:14:30 bot started (paper mode, no real orders)
+2026-12-14 05:14:31 SIGNAL SHORT BTC-USDT okx 15m [SMC-BOS] entry 47301.1 SL 47487.7 TP 46741.2
+2026-12-14 05:14:32 SIGNAL LONG SOL-USDT okx 1h [PA] entry 57.93 SL 57.5783 TP 58.9851
+2026-12-14 05:14:42 SIGNAL SHORT GOOGLON-USDT kucoin 1h [PA] entry 271.29 SL 272.131 TP 268.766
+2026-12-14 05:14:43 SIGNAL LONG EDEN-USDT kucoin 15m [PA] entry 0.1411 SL 0.131176 TP 0.170873
+2026-12-14 05:14:52 SIGNAL LONG HYPE_USDT gate 1h [PA] entry 61.01 SL 60.8011 TP 61.6366
+2026-12-14 05:15:07 [bybit] no data (network/geo-block?)
+2026-12-14 05:15:13 [binance] no data (network/geo-block?)
+2026-12-14 05:15:13 CLOSED short SOL-USDT okx [PA] R=-1.0
+2026-12-14 05:15:13 CLOSED long MON-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-14 05:15:14 CLOSED long NEAR_USDT gate [PA] R=-1.0
+2026-12-14 05:15:15 paper: 407 closed, win 22%, total -43.4R, 6 open | A+ only: 12 trades, +0.0R
