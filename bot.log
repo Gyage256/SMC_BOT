@@ -1294,3 +1294,14 @@
 2026-12-14 05:15:13 CLOSED long MON-USDT okx [SMC-CHoCH] R=-1.0
 2026-12-14 05:15:14 CLOSED long NEAR_USDT gate [PA] R=-1.0
 2026-12-14 05:15:15 paper: 407 closed, win 22%, total -43.4R, 6 open | A+ only: 12 trades, +0.0R
+2026-12-14 22:54:53 bot started (paper mode, no real orders)
+2026-12-14 22:55:01 SIGNAL LONG TRUMP-USDT okx 1h [SMC-CHoCH] entry 0.7389 SL 0.724533 TP 0.782001
+2026-12-14 22:55:07 SIGNAL SHORT LTC-USDT kucoin 15m [PA] entry 39.74 SL 40.223 TP 38.291
+2026-12-14 22:55:32 [bybit] no data (network/geo-block?)
+2026-12-14 22:55:39 [binance] no data (network/geo-block?)
+2026-12-14 22:55:39 CLOSED short BTC-USDT okx [SMC-BOS] R=-1.0
+2026-12-14 22:55:39 CLOSED long SOL-USDT okx [PA] R=-1.0
+2026-12-14 22:55:39 CLOSED short GOOGLON-USDT kucoin [PA] R=-1.0
+2026-12-14 22:55:39 CLOSED long EDEN-USDT kucoin [PA] R=-1.0
+2026-12-14 22:55:40 CLOSED long HYPE_USDT gate [PA] R=-1.0
+2026-12-14 22:55:40 paper: 412 closed, win 22%, total -48.4R, 3 open | A+ only: 12 trades, +0.0R
