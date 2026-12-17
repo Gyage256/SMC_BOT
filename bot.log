@@ -1343,3 +1343,13 @@
 2026-12-17 00:31:49 CLOSED long PEPE-USDT okx [PA] R=-1.0
 2026-12-17 00:31:49 CLOSED short TAO-USDT kucoin [PA] R=-1.0
 2026-12-17 00:31:50 paper: 420 closed, win 22%, total -52.4R, 9 open | A+ only: 12 trades, +0.0R
+2026-12-17 06:34:20 bot started (paper mode, no real orders)
+2026-12-17 06:34:28 SIGNAL LONG XNVDA-USDT okx 1h [PA] entry 127.03 SL 125.879 TP 130.482
+2026-12-17 06:34:58 [bybit] no data (network/geo-block?)
+2026-12-17 06:35:04 [binance] no data (network/geo-block?)
+2026-12-17 06:35:05 CLOSED long TAO-USDT kucoin [SMC-CHoCH] R=+3.0
+2026-12-17 06:35:05 CLOSED long GOOGLON-USDT kucoin [PA] R=+3.0
+2026-12-17 06:35:05 CLOSED long BTC-USDT okx [PA] R=+3.0
+2026-12-17 06:35:05 CLOSED long XRP-USDT okx [PA] R=+3.0
+2026-12-17 06:35:06 CLOSED long BNB_USDT gate [PA] R=+3.0
+2026-12-17 06:35:06 paper: 425 closed, win 23%, total -37.4R, 5 open | A+ only: 12 trades, +0.0R
