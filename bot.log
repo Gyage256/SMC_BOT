@@ -1332,3 +1332,14 @@
 2026-12-16 18:27:01 CLOSED long ETH-USDT okx [SMC-CHoCH] R=-1.0
 2026-12-16 18:27:01 CLOSED short XRP-USDT okx [SMC-BOS] R=+3.0
 2026-12-16 18:27:02 paper: 418 closed, win 22%, total -50.4R, 6 open | A+ only: 12 trades, +0.0R
+2026-12-17 00:31:01 bot started (paper mode, no real orders)
+2026-12-17 00:31:01 SIGNAL LONG BTC-USDT okx 15m [PA] entry 44205.8 SL 43840.7 TP 45301.2
+2026-12-17 00:31:05 SIGNAL LONG ZEC-USDT okx 15m [SMC-BOS] entry 650.07 SL 640.516 TP 678.732
+2026-12-17 00:31:06 SIGNAL LONG XRP-USDT okx 15m [PA] entry 0.7322 SL 0.728694 TP 0.742719
+2026-12-17 00:31:16 SIGNAL SHORT ZEC-USDT kucoin 1h [SUPPLY] entry 651.821 SL 666.27 TP 608.473
+2026-12-17 00:31:34 SIGNAL LONG BNB_USDT gate 15m [PA] entry 430.5 SL 428.641 TP 436.078
+2026-12-17 00:31:42 [bybit] no data (network/geo-block?)
+2026-12-17 00:31:48 [binance] no data (network/geo-block?)
+2026-12-17 00:31:49 CLOSED long PEPE-USDT okx [PA] R=-1.0
+2026-12-17 00:31:49 CLOSED short TAO-USDT kucoin [PA] R=-1.0
+2026-12-17 00:31:50 paper: 420 closed, win 22%, total -52.4R, 9 open | A+ only: 12 trades, +0.0R
