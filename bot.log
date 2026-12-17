@@ -1353,3 +1353,11 @@
 2026-12-17 06:35:05 CLOSED long XRP-USDT okx [PA] R=+3.0
 2026-12-17 06:35:06 CLOSED long BNB_USDT gate [PA] R=+3.0
 2026-12-17 06:35:06 paper: 425 closed, win 23%, total -37.4R, 5 open | A+ only: 12 trades, +0.0R
+2026-12-17 13:44:42 bot started (paper mode, no real orders)
+2026-12-17 13:44:58 SIGNAL SHORT GEN-USDT kucoin 15m [SMC-BOS] entry 0.02823 SL 0.0291915 TP 0.0253455
+2026-12-17 13:45:21 [bybit] no data (network/geo-block?)
+2026-12-17 13:45:27 [binance] no data (network/geo-block?)
+2026-12-17 13:45:27 CLOSED short GOOGLON-USDT kucoin [SMC-CHoCH] R=-1.0
+2026-12-17 13:45:28 CLOSED short ZEC-USDT kucoin [SUPPLY] R=-1.0
+2026-12-17 13:45:28 CLOSED long XNVDA-USDT okx [PA] R=+3.0
+2026-12-17 13:45:28 paper: 428 closed, win 23%, total -36.4R, 3 open | A+ only: 12 trades, +0.0R
