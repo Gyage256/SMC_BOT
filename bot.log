@@ -1390,3 +1390,13 @@
 2026-12-18 01:45:18 CLOSED long WLD-USDT okx [PA] R=-1.0
 2026-12-18 01:45:18 CLOSED long ELSA-USDT kucoin [DEMAND] R=-1.0
 2026-12-18 01:45:19 paper: 436 closed, win 23%, total -40.4R, 4 open | A+ only: 12 trades, +0.0R
+2026-12-18 07:20:22 bot started (paper mode, no real orders)
+2026-12-18 07:20:23 SIGNAL SHORT BTC-USDT okx 1h [PA] entry 44849 SL 45162.5 TP 43908.5
+2026-12-18 07:20:26 SIGNAL SHORT XNVDA-USDT okx 15m [SMC-BOS] entry 134.37 SL 134.75 TP 133.229
+2026-12-18 07:20:27 SIGNAL LONG HYPE-USDT okx 15m [PA] entry 63.856 SL 63.6773 TP 64.3921
+2026-12-18 07:20:30 SIGNAL SHORT XSOXL-USDT okx 1h [SMC-CHoCH] entry 41.07 SL 41.9707 TP 38.3679
+2026-12-18 07:20:55 [bybit] no data (network/geo-block?)
+2026-12-18 07:21:01 [binance] no data (network/geo-block?)
+2026-12-18 07:21:02 CLOSED long XRP-USDT okx [PA] R=-1.0
+2026-12-18 07:21:02 CLOSED short BNB_USDT gate [PA] R=+3.0
+2026-12-18 07:21:02 paper: 438 closed, win 23%, total -38.4R, 6 open | A+ only: 12 trades, +0.0R
