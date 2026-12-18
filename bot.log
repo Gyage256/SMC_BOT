@@ -1425,3 +1425,12 @@
 2026-12-18 18:54:22 CLOSED short ASTER-USDT kucoin [SMC-CHoCH] R=-1.0
 2026-12-18 18:54:22 CLOSED short ZEC_USDT gate [PA] R=-1.0
 2026-12-18 18:54:23 paper: 448 closed, win 23%, total -32.4R, 3 open | A+ only: 12 trades, +0.0R
+2026-12-18 22:39:11 bot started (paper mode, no real orders)
+2026-12-18 22:39:11 SIGNAL LONG BTC-USDT okx 15m [SMC-BOS] entry 45799.8 SL 45476.4 TP 46770
+2026-12-18 22:39:19 SIGNAL LONG XSOXL-USDT okx 15m [PA] entry 45.02 SL 44.8124 TP 45.6429
+2026-12-18 22:39:20 SIGNAL LONG NEAR-USDT okx 1h [PA] entry 2.372 SL 2.31874 TP 2.53177
+2026-12-18 22:39:26 SIGNAL LONG ARB-USDT kucoin 1h [SMC-CHoCH] entry 0.1107 SL 0.106438 TP 0.123486
+2026-12-18 22:39:51 [bybit] no data (network/geo-block?)
+2026-12-18 22:39:57 [binance] no data (network/geo-block?)
+2026-12-18 22:39:57 CLOSED short O_USDT gate [PA] R=-1.0
+2026-12-18 22:39:58 paper: 449 closed, win 23%, total -33.4R, 6 open | A+ only: 12 trades, +0.0R
