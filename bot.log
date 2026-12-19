@@ -1486,3 +1486,10 @@
 2026-12-19 20:36:11 CLOSED short NEAR-USDT kucoin [PA] R=-1.0
 2026-12-19 20:36:12 CLOSED long HYPE_USDT gate [PA] R=-1.0
 2026-12-19 20:36:13 paper: 464 closed, win 23%, total -28.4R, 8 open | A+ only: 12 trades, +0.0R
+2026-12-19 23:29:56 bot started (paper mode, no real orders)
+2026-12-19 23:29:57 SIGNAL LONG ETH-USDT okx 1h [PA] entry 1562.49 SL 1552.93 TP 1591.16
+2026-12-19 23:30:21 SIGNAL LONG BNB_USDT gate 15m [SMC-CHoCH] entry 453.8 SL 452.27 TP 458.39
+2026-12-19 23:30:29 [bybit] no data (network/geo-block?)
+2026-12-19 23:30:35 [binance] no data (network/geo-block?)
+2026-12-19 23:30:36 CLOSED short ARB-USDT kucoin [PA] R=-1.0
+2026-12-19 23:30:37 paper: 465 closed, win 23%, total -29.4R, 9 open | A+ only: 12 trades, +0.0R
