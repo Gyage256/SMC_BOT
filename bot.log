@@ -1544,3 +1544,14 @@
 2026-12-20 18:55:24 CLOSED long BTC-USDT kucoin [PA] R=-1.0
 2026-12-20 18:55:24 CLOSED short WIF-USDT kucoin [PA] R=-1.0
 2026-12-20 18:55:24 paper: 482 closed, win 23%, total -37.4R, 10 open | A+ only: 12 trades, +0.0R
+2026-12-20 22:09:29 bot started (paper mode, no real orders)
+2026-12-20 22:09:31 SIGNAL SHORT SOL-USDT okx 15m [PA] entry 59.49 SL 59.6281 TP 59.0756
+2026-12-20 22:10:03 [bybit] no data (network/geo-block?)
+2026-12-20 22:10:09 [binance] no data (network/geo-block?)
+2026-12-20 22:10:10 CLOSED short PEPE-USDT okx [PA] R=+3.0
+2026-12-20 22:10:10 CLOSED long SOL-USDT okx [PA] R=-1.0
+2026-12-20 22:10:10 CLOSED short ZEC-USDT okx [PA] R=-1.0
+2026-12-20 22:10:10 CLOSED long GEN-USDT kucoin [SMC-CHoCH+DEMAND] R=+3.0
+2026-12-20 22:10:10 CLOSED long ASTER-USDT kucoin [SMC-CHoCH+DEMAND] R=-1.0
+2026-12-20 22:10:10 CLOSED long LTC-USDT kucoin [SMC-BOS] R=-1.0
+2026-12-20 22:10:11 paper: 488 closed, win 23%, total -35.4R, 5 open | A+ only: 14 trades, +2.0R
