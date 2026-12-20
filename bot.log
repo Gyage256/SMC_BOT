@@ -1493,3 +1493,13 @@
 2026-12-19 23:30:35 [binance] no data (network/geo-block?)
 2026-12-19 23:30:36 CLOSED short ARB-USDT kucoin [PA] R=-1.0
 2026-12-19 23:30:37 paper: 465 closed, win 23%, total -29.4R, 9 open | A+ only: 12 trades, +0.0R
+2026-12-20 02:16:36 bot started (paper mode, no real orders)
+2026-12-20 02:16:38 SIGNAL SHORT SOL-USDT okx 15m [PA] entry 59.85 SL 60.0904 TP 59.1287
+2026-12-20 02:16:41 SIGNAL SHORT ZEC-USDT okx 15m [PA] entry 667.97 SL 671.591 TP 657.106
+2026-12-20 02:16:45 SIGNAL LONG HYPE-USDT okx 15m [PA] entry 66.757 SL 66.5016 TP 67.5233
+2026-12-20 02:16:56 SIGNAL SHORT BNB-USDT kucoin 15m [PA] entry 450.601 SL 453.793 TP 441.024
+2026-12-20 02:17:16 [bybit] no data (network/geo-block?)
+2026-12-20 02:17:22 [binance] no data (network/geo-block?)
+2026-12-20 02:17:23 CLOSED long BTC-USDT okx [PA] R=-1.0
+2026-12-20 02:17:25 CLOSED long BNB_USDT gate [SMC-CHoCH] R=-1.0
+2026-12-20 02:17:26 paper: 467 closed, win 23%, total -31.4R, 11 open | A+ only: 12 trades, +0.0R
