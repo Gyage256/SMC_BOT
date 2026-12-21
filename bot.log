@@ -1576,3 +1576,15 @@
 2026-12-21 07:24:16 CLOSED long SKYAI_USDT gate [PA] R=-1.0
 2026-12-21 07:24:16 CLOSED long WLD_USDT gate [DEMAND] R=+3.0
 2026-12-21 07:24:17 paper: 492 closed, win 23%, total -35.4R, 10 open | A+ only: 14 trades, +2.0R
+2026-12-21 17:04:16 bot started (paper mode, no real orders)
+2026-12-21 17:04:29 SIGNAL SHORT TAO-USDT kucoin 1h [SMC-BOS] entry 166.16 SL 167.47 TP 162.23
+2026-12-21 17:04:41 SIGNAL SHORT USD1_USDT gate 15m [PA] entry 0.9997 SL 0.999815 TP 0.999355
+2026-12-21 17:04:48 [bybit] no data (network/geo-block?)
+2026-12-21 17:04:54 [binance] no data (network/geo-block?)
+2026-12-21 17:04:55 CLOSED long ARB-USDT kucoin [SMC-CHoCH] R=-1.0
+2026-12-21 17:04:55 CLOSED long GEN-USDT kucoin [PA] R=-1.0
+2026-12-21 17:04:55 CLOSED short HYPE-USDT okx [SMC-BOS] R=-1.0
+2026-12-21 17:04:55 CLOSED long DOGE-USDT okx [PA] R=-1.0
+2026-12-21 17:04:55 CLOSED short PEPE-USDT okx [PA] R=+3.0
+2026-12-21 17:04:55 CLOSED short UNI-USDT okx [SMC-CHoCH] R=+3.0
+2026-12-21 17:04:56 paper: 498 closed, win 23%, total -33.4R, 6 open | A+ only: 14 trades, +2.0R
