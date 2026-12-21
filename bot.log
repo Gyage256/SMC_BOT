@@ -1588,3 +1588,11 @@
 2026-12-21 17:04:55 CLOSED short PEPE-USDT okx [PA] R=+3.0
 2026-12-21 17:04:55 CLOSED short UNI-USDT okx [SMC-CHoCH] R=+3.0
 2026-12-21 17:04:56 paper: 498 closed, win 23%, total -33.4R, 6 open | A+ only: 14 trades, +2.0R
+2026-12-21 23:32:29 bot started (paper mode, no real orders)
+2026-12-21 23:32:33 SIGNAL SHORT ZEC-USDT okx 1h [SMC-BOS] entry 616.91 SL 622.834 TP 599.138
+2026-12-21 23:32:33 SIGNAL SHORT HYPE-USDT okx 15m [PA] entry 65.244 SL 65.4338 TP 64.6746
+2026-12-21 23:32:39 SIGNAL SHORT XNVDA-USDT okx 15m [PA] entry 142.06 SL 142.58 TP 140.5
+2026-12-21 23:33:12 [bybit] no data (network/geo-block?)
+2026-12-21 23:33:18 [binance] no data (network/geo-block?)
+2026-12-21 23:33:19 CLOSED short TAO-USDT kucoin [SMC-BOS] R=-1.0
+2026-12-21 23:33:20 paper: 499 closed, win 23%, total -34.4R, 8 open | A+ only: 14 trades, +2.0R
