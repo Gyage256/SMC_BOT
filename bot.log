@@ -1555,3 +1555,12 @@
 2026-12-20 22:10:10 CLOSED long ASTER-USDT kucoin [SMC-CHoCH+DEMAND] R=-1.0
 2026-12-20 22:10:10 CLOSED long LTC-USDT kucoin [SMC-BOS] R=-1.0
 2026-12-20 22:10:11 paper: 488 closed, win 23%, total -35.4R, 5 open | A+ only: 14 trades, +2.0R
+2026-12-21 01:16:31 bot started (paper mode, no real orders)
+2026-12-21 01:16:38 SIGNAL SHORT NEAR-USDT okx 1h [SMC-CHoCH] entry 2.279 SL 2.361 TP 2.033
+2026-12-21 01:16:47 SIGNAL LONG GEN-USDT kucoin 1h [PA] entry 0.02665 SL 0.0251493 TP 0.0311521
+2026-12-21 01:17:02 SIGNAL LONG WLD_USDT gate 15m [DEMAND] entry 0.23851 SL 0.236901 TP 0.243338
+2026-12-21 01:17:08 [bybit] no data (network/geo-block?)
+2026-12-21 01:17:15 [binance] no data (network/geo-block?)
+2026-12-21 01:17:15 CLOSED long ENA-USDT okx [SMC-BOS] R=-1.0
+2026-12-21 01:17:15 CLOSED short SOL-USDT okx [PA] R=-1.0
+2026-12-21 01:17:16 paper: 490 closed, win 23%, total -37.4R, 6 open | A+ only: 14 trades, +2.0R
