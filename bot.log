@@ -1622,3 +1622,11 @@
 2026-12-22 11:47:20 CLOSED long ASTER-USDT kucoin [SMC-BOS] R=-1.0
 2026-12-22 11:47:20 CLOSED short BNB-USDT kucoin [SUPPLY] R=+3.0
 2026-12-22 11:47:21 paper: 508 closed, win 24%, total -27.4R, 8 open | A+ only: 14 trades, +2.0R
+2026-12-22 18:20:55 bot started (paper mode, no real orders)
+2026-12-22 18:21:14 SIGNAL SHORT TAO-USDT kucoin 1h [SMC-BOS] entry 161.82 SL 164.66 TP 153.299
+2026-12-22 18:21:15 SIGNAL SHORT ASTER-USDT kucoin 15m [SMC-BOS] entry 0.3879 SL 0.389728 TP 0.382416
+2026-12-22 18:21:36 [bybit] no data (network/geo-block?)
+2026-12-22 18:21:42 [binance] no data (network/geo-block?)
+2026-12-22 18:21:42 CLOSED short NEAR-USDT okx [SMC-CHoCH] R=+3.0
+2026-12-22 18:21:43 CLOSED long BTC_USDT gate [PA] R=-1.0
+2026-12-22 18:21:44 paper: 510 closed, win 24%, total -25.4R, 8 open | A+ only: 14 trades, +2.0R
