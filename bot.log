@@ -1609,3 +1609,16 @@
 2026-12-22 04:11:45 CLOSED short HYPE-USDT okx [PA] R=-1.0
 2026-12-22 04:11:45 CLOSED short XNVDA-USDT okx [PA] R=+3.0
 2026-12-22 04:11:46 paper: 503 closed, win 23%, total -30.4R, 9 open | A+ only: 14 trades, +2.0R
+2026-12-22 11:46:31 bot started (paper mode, no real orders)
+2026-12-22 11:46:34 SIGNAL SHORT SOL-USDT okx 1h [SMC-BOS] entry 57.83 SL 58.3921 TP 56.1438
+2026-12-22 11:46:47 SIGNAL LONG KCS-USDT kucoin 1h [SMC-CHoCH] entry 2.522 SL 2.39396 TP 2.90611
+2026-12-22 11:46:52 SIGNAL LONG LTC-USDT kucoin 1h [PA] entry 42.07 SL 41.092 TP 45.004
+2026-12-22 11:46:55 SIGNAL LONG BTC_USDT gate 1h [PA] entry 45615.2 SL 45251.1 TP 46707.5
+2026-12-22 11:47:13 [bybit] no data (network/geo-block?)
+2026-12-22 11:47:19 [binance] no data (network/geo-block?)
+2026-12-22 11:47:20 CLOSED short BTC-USDT okx [SUPPLY] R=+3.0
+2026-12-22 11:47:20 CLOSED short ONDO-USDT okx [PA] R=-1.0
+2026-12-22 11:47:20 CLOSED long XRP-USDT okx [PA] R=-1.0
+2026-12-22 11:47:20 CLOSED long ASTER-USDT kucoin [SMC-BOS] R=-1.0
+2026-12-22 11:47:20 CLOSED short BNB-USDT kucoin [SUPPLY] R=+3.0
+2026-12-22 11:47:21 paper: 508 closed, win 24%, total -27.4R, 8 open | A+ only: 14 trades, +2.0R
