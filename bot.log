@@ -1686,3 +1686,11 @@
 2026-12-23 22:18:18 CLOSED short DOGE-USDT okx [PA] R=-1.0
 2026-12-23 22:18:18 CLOSED short XRP_USDT gate [SMC-CHoCH] R=-1.0
 2026-12-23 22:18:19 paper: 528 closed, win 23%, total -43.4R, 8 open | A+ only: 14 trades, +2.0R
+2026-12-24 02:47:02 bot started (paper mode, no real orders)
+2026-12-24 02:47:05 SIGNAL LONG ZEC-USDT okx 1h [PA] entry 707.95 SL 698.893 TP 735.121
+2026-12-24 02:47:10 SIGNAL LONG XNVDA-USDT okx 15m [PA] entry 139.95 SL 139.551 TP 141.148
+2026-12-24 02:47:14 SIGNAL LONG PHELIX-USDT kucoin 15m [DEMAND] entry 0.01315 SL 0.0120628 TP 0.0164116
+2026-12-24 02:47:28 SIGNAL LONG XAUT_USDT gate 15m [PA] entry 3610.22 SL 3604.46 TP 3627.49
+2026-12-24 02:47:36 [bybit] no data (network/geo-block?)
+2026-12-24 02:47:42 [binance] no data (network/geo-block?)
+2026-12-24 02:47:43 paper: 528 closed, win 23%, total -43.4R, 12 open | A+ only: 14 trades, +2.0R
