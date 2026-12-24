@@ -1694,3 +1694,14 @@
 2026-12-24 02:47:36 [bybit] no data (network/geo-block?)
 2026-12-24 02:47:42 [binance] no data (network/geo-block?)
 2026-12-24 02:47:43 paper: 528 closed, win 23%, total -43.4R, 12 open | A+ only: 14 trades, +2.0R
+2026-12-24 09:31:08 bot started (paper mode, no real orders)
+2026-12-24 09:31:27 SIGNAL LONG SUI-USDT kucoin 1h [SMC-BOS] entry 0.5796 SL 0.570241 TP 0.607678
+2026-12-24 09:31:47 [bybit] no data (network/geo-block?)
+2026-12-24 09:31:53 [binance] no data (network/geo-block?)
+2026-12-24 09:31:54 CLOSED short NEAR-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-24 09:31:54 CLOSED short STRK-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-24 09:31:54 CLOSED long ZEC-USDT okx [PA] R=+3.0
+2026-12-24 09:31:55 CLOSED long XNVDA-USDT okx [PA] R=+3.0
+2026-12-24 09:31:55 CLOSED long PHELIX-USDT kucoin [DEMAND] R=+3.0
+2026-12-24 09:31:55 CLOSED long XAUT_USDT gate [PA] R=+3.0
+2026-12-24 09:31:55 paper: 534 closed, win 23%, total -33.4R, 7 open | A+ only: 14 trades, +2.0R
