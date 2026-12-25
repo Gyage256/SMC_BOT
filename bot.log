@@ -1724,3 +1724,15 @@
 2026-12-24 21:43:47 CLOSED short ELSA-USDT kucoin [SUPPLY] R=-1.0
 2026-12-24 21:43:47 CLOSED short SKYAI_USDT gate [SMC-BOS] R=-1.0
 2026-12-24 21:43:48 paper: 537 closed, win 23%, total -36.4R, 12 open | A+ only: 14 trades, +2.0R
+2026-12-25 01:56:02 bot started (paper mode, no real orders)
+2026-12-25 01:56:03 SIGNAL LONG ETH-USDT okx 1h [PA] entry 1560.52 SL 1553.73 TP 1580.9
+2026-12-25 01:56:09 SIGNAL SHORT PEPE-USDT okx 1h [PA] entry 3.8896e-06 SL 3.91907e-06 TP 3.80119e-06
+2026-12-25 01:56:15 SIGNAL LONG SUI-USDT kucoin 15m [PA] entry 0.5846 SL 0.581291 TP 0.594526
+2026-12-25 01:56:26 SIGNAL LONG NEAR_USDT gate 15m [PA] entry 2.26 SL 2.24631 TP 2.30106
+2026-12-25 01:56:36 [bybit] no data (network/geo-block?)
+2026-12-25 01:56:42 [binance] no data (network/geo-block?)
+2026-12-25 01:56:43 CLOSED long HYPE-USDT okx [PA] R=+3.0
+2026-12-25 01:56:43 CLOSED short HYPE-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-25 01:56:43 CLOSED long PUMP-USDT okx [PA] R=+3.0
+2026-12-25 01:56:43 CLOSED short ADA-USDT okx [PA] R=-1.0
+2026-12-25 01:56:44 paper: 541 closed, win 23%, total -32.4R, 12 open | A+ only: 14 trades, +2.0R
