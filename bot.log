@@ -1736,3 +1736,14 @@
 2026-12-25 01:56:43 CLOSED long PUMP-USDT okx [PA] R=+3.0
 2026-12-25 01:56:43 CLOSED short ADA-USDT okx [PA] R=-1.0
 2026-12-25 01:56:44 paper: 541 closed, win 23%, total -32.4R, 12 open | A+ only: 14 trades, +2.0R
+2026-12-25 08:43:51 bot started (paper mode, no real orders)
+2026-12-25 08:43:56 SIGNAL LONG DOGE-USDT okx 1h [SMC-CHoCH] entry 0.05061 SL 0.0499329 TP 0.0526412
+2026-12-25 08:43:57 SIGNAL SHORT RLUSD-USDT okx 15m [PA] entry 1.0006 SL 1.00071 TP 1.00028
+2026-12-25 08:44:29 [bybit] no data (network/geo-block?)
+2026-12-25 08:44:36 [binance] no data (network/geo-block?)
+2026-12-25 08:44:36 CLOSED short PHELIX-USDT kucoin [PA] R=-1.0
+2026-12-25 08:44:37 CLOSED long ETH-USDT okx [PA] R=+3.0
+2026-12-25 08:44:37 CLOSED short PEPE-USDT okx [PA] R=-1.0
+2026-12-25 08:44:37 CLOSED long SUI-USDT kucoin [PA] R=-1.0
+2026-12-25 08:44:37 CLOSED long NEAR_USDT gate [PA] R=-1.0
+2026-12-25 08:44:37 paper: 546 closed, win 23%, total -33.4R, 9 open | A+ only: 14 trades, +2.0R
