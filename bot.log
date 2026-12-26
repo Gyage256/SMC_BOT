@@ -1806,3 +1806,12 @@
 2026-12-26 14:28:04 CLOSED short PEPE-USDT okx [PA] R=-1.0
 2026-12-26 14:28:04 CLOSED short VERITY-USDT kucoin [PA] R=-1.0
 2026-12-26 14:28:05 paper: 564 closed, win 23%, total -47.4R, 12 open | A+ only: 15 trades, +1.0R
+2026-12-26 19:01:34 bot started (paper mode, no real orders)
+2026-12-26 19:01:36 SIGNAL SHORT ETH-USDT okx 1h [SUPPLY] entry 1583.06 SL 1595.17 TP 1546.74
+2026-12-26 19:01:49 SIGNAL LONG SUI-USDT kucoin 15m [PA] entry 0.5732 SL 0.572025 TP 0.576725
+2026-12-26 19:02:08 [bybit] no data (network/geo-block?)
+2026-12-26 19:02:14 [binance] no data (network/geo-block?)
+2026-12-26 19:02:15 CLOSED short HYPE-USDT okx [SUPPLY] R=-1.0
+2026-12-26 19:02:15 CLOSED long XRP-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-26 19:02:16 CLOSED short SUI-USDT kucoin [PA] R=-1.0
+2026-12-26 19:02:16 paper: 567 closed, win 23%, total -50.4R, 11 open | A+ only: 15 trades, +1.0R
