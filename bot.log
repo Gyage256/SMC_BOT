@@ -1770,3 +1770,11 @@
 2026-12-25 21:17:57 CLOSED short STRK-USDT okx [SMC-BOS] R=-1.0
 2026-12-25 21:17:58 CLOSED long USD1_USDT gate [PA] R=-1.0
 2026-12-25 21:17:58 paper: 553 closed, win 23%, total -36.4R, 10 open | A+ only: 14 trades, +2.0R
+2026-12-26 01:22:23 bot started (paper mode, no real orders)
+2026-12-26 01:22:33 SIGNAL LONG STRK-USDT okx 15m [PA] entry 0.06336 SL 0.0626692 TP 0.0654324
+2026-12-26 01:22:54 SIGNAL SHORT PREDICT-USDT kucoin 15m [PA] entry 0.7049 SL 0.715872 TP 0.671984
+2026-12-26 01:23:13 [bybit] no data (network/geo-block?)
+2026-12-26 01:23:20 [binance] no data (network/geo-block?)
+2026-12-26 01:23:22 CLOSED short ASTER-USDT kucoin [SMC-BOS] R=-1.0
+2026-12-26 01:23:22 CLOSED short BNB_USDT gate [PA] R=-1.0
+2026-12-26 01:23:23 paper: 555 closed, win 23%, total -38.4R, 10 open | A+ only: 14 trades, +2.0R
