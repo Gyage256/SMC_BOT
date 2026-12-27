@@ -1833,3 +1833,16 @@
 2026-12-27 01:59:56 CLOSED long BNB-USDT kucoin [PA] R=-1.0
 2026-12-27 01:59:56 CLOSED long INJ_USDT gate [PA] R=-1.0
 2026-12-27 01:59:57 paper: 571 closed, win 23%, total -54.4R, 13 open | A+ only: 16 trades, +0.0R
+2026-12-27 08:38:17 bot started (paper mode, no real orders)
+2026-12-27 08:38:22 SIGNAL LONG DOGE-USDT okx 15m [PA] entry 0.04904 SL 0.0487769 TP 0.0498294
+2026-12-27 08:38:24 SIGNAL LONG XRP-USDT okx 15m [PA] entry 0.8087 SL 0.805483 TP 0.818351
+2026-12-27 08:38:51 [bybit] no data (network/geo-block?)
+2026-12-27 08:38:57 [binance] no data (network/geo-block?)
+2026-12-27 08:38:57 CLOSED long SOL-USDT okx [DEMAND+PA] R=+0.726
+2026-12-27 08:38:58 CLOSED short BNB-USDT okx [SMC-CHoCH] R=-1.0
+2026-12-27 08:38:58 CLOSED short ETH-USDT okx [SUPPLY] R=-1.0
+2026-12-27 08:38:58 CLOSED long NEAR-USDT okx [PA] R=-1.0
+2026-12-27 08:38:58 CLOSED short BTC-USDT kucoin [PA] R=-1.0
+2026-12-27 08:38:59 CLOSED short VERITY-USDT kucoin [PA] R=-1.0
+2026-12-27 08:38:59 CLOSED long PIEVERSE-USDT kucoin [PA] R=+3.0
+2026-12-27 08:38:59 paper: 578 closed, win 23%, total -55.7R, 8 open | A+ only: 17 trades, +0.7R
