@@ -1846,3 +1846,12 @@
 2026-12-27 08:38:59 CLOSED short VERITY-USDT kucoin [PA] R=-1.0
 2026-12-27 08:38:59 CLOSED long PIEVERSE-USDT kucoin [PA] R=+3.0
 2026-12-27 08:38:59 paper: 578 closed, win 23%, total -55.7R, 8 open | A+ only: 17 trades, +0.7R
+2026-12-27 15:39:18 bot started (paper mode, no real orders)
+2026-12-27 15:39:37 SIGNAL SHORT DOT-USDT kucoin 1h [PA] entry 0.538 SL 0.542254 TP 0.525239
+2026-12-27 15:39:48 SIGNAL SHORT STRK_USDT gate 1h [PA] entry 0.0611 SL 0.0626859 TP 0.0563424
+2026-12-27 15:39:55 [bybit] no data (network/geo-block?)
+2026-12-27 15:40:01 [binance] no data (network/geo-block?)
+2026-12-27 15:40:01 CLOSED short PHELIX-USDT kucoin [PA] R=+3.0
+2026-12-27 15:40:02 CLOSED long DOGE-USDT okx [PA] R=-1.0
+2026-12-27 15:40:02 CLOSED long XRP-USDT okx [PA] R=-1.0
+2026-12-27 15:40:02 paper: 581 closed, win 23%, total -54.7R, 7 open | A+ only: 17 trades, +0.7R
