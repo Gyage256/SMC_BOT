@@ -1969,3 +1969,13 @@
 2026-12-30 08:43:50 CLOSED short PIEVERSE-USDT kucoin [PA] R=+3.0
 2026-12-30 08:43:51 CLOSED long SOL_USDT gate [PA] R=-1.0
 2026-12-30 08:43:51 paper: 619 closed, win 23%, total -54.5R, 5 open | A+ only: 17 trades, +0.7R
+2026-12-30 16:38:09 bot started (paper mode, no real orders)
+2026-12-30 16:38:11 SIGNAL LONG BTC-USDT okx 1h [SMC-BOS] entry 48891 SL 48580.6 TP 49822.2
+2026-12-30 16:38:18 SIGNAL SHORT XRP-USDT okx 1h [PA] entry 0.7497 SL 0.756769 TP 0.728492
+2026-12-30 16:38:26 SIGNAL LONG XRP-USDT kucoin 1h [SMC-CHoCH] entry 0.75112 SL 0.747825 TP 0.761005
+2026-12-30 16:38:40 SIGNAL LONG WIF-USDT kucoin 1h [SMC-BOS] entry 0.1183 SL 0.114561 TP 0.129518
+2026-12-30 16:38:59 [bybit] no data (network/geo-block?)
+2026-12-30 16:39:06 [binance] no data (network/geo-block?)
+2026-12-30 16:39:07 CLOSED short ETH-USDT kucoin [SMC-CHoCH] R=-1.0
+2026-12-30 16:39:07 CLOSED long ELSA-USDT kucoin [SMC-BOS] R=-1.0
+2026-12-30 16:39:09 paper: 621 closed, win 23%, total -56.5R, 7 open | A+ only: 17 trades, +0.7R
