@@ -1979,3 +1979,16 @@
 2026-12-30 16:39:07 CLOSED short ETH-USDT kucoin [SMC-CHoCH] R=-1.0
 2026-12-30 16:39:07 CLOSED long ELSA-USDT kucoin [SMC-BOS] R=-1.0
 2026-12-30 16:39:09 paper: 621 closed, win 23%, total -56.5R, 7 open | A+ only: 17 trades, +0.7R
+2026-12-30 22:29:45 bot started (paper mode, no real orders)
+2026-12-30 22:29:47 SIGNAL LONG ETH-USDT okx 15m [PA] entry 1591.76 SL 1565.82 TP 1669.57
+2026-12-30 22:29:47 SIGNAL LONG ZEC-USDT okx 15m [SMC-BOS] entry 984.82 SL 949.017 TP 1092.23
+2026-12-30 22:29:50 SIGNAL LONG STRK-USDT okx 1h [SMC-BOS] entry 0.07108 SL 0.070227 TP 0.073639
+2026-12-30 22:29:54 SIGNAL LONG BANANA-USDT okx 1h [DEMAND] entry 4.181 SL 3.66845 TP 5.71865
+2026-12-30 22:29:55 SIGNAL SHORT BTC-USDT kucoin 1h [SMC-CHoCH] entry 48871.3 SL 49258.8 TP 47708.8
+2026-12-30 22:30:20 [bybit] no data (network/geo-block?)
+2026-12-30 22:30:26 [binance] no data (network/geo-block?)
+2026-12-30 22:30:26 CLOSED long DOT-USDT kucoin [PA] R=-1.0
+2026-12-30 22:30:26 CLOSED long BTC-USDT okx [SMC-BOS] R=-1.0
+2026-12-30 22:30:27 CLOSED long XRP-USDT kucoin [SMC-CHoCH] R=-1.0
+2026-12-30 22:30:27 CLOSED long WIF-USDT kucoin [SMC-BOS] R=-1.0
+2026-12-30 22:30:27 paper: 625 closed, win 23%, total -60.5R, 8 open | A+ only: 17 trades, +0.7R
