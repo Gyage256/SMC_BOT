@@ -1992,3 +1992,12 @@
 2026-12-30 22:30:27 CLOSED long XRP-USDT kucoin [SMC-CHoCH] R=-1.0
 2026-12-30 22:30:27 CLOSED long WIF-USDT kucoin [SMC-BOS] R=-1.0
 2026-12-30 22:30:27 paper: 625 closed, win 23%, total -60.5R, 8 open | A+ only: 17 trades, +0.7R
+2026-12-31 02:59:01 bot started (paper mode, no real orders)
+2026-12-31 02:59:06 SIGNAL SHORT HYPE-USDT okx 1h [SUPPLY] entry 68.376 SL 68.5043 TP 67.9911
+2026-12-31 02:59:41 [bybit] no data (network/geo-block?)
+2026-12-31 02:59:47 [binance] no data (network/geo-block?)
+2026-12-31 02:59:47 CLOSED long KCS-USDT kucoin [SMC-CHoCH] R=+3.0
+2026-12-31 02:59:47 CLOSED short XRP-USDT okx [PA] R=-1.0
+2026-12-31 02:59:48 CLOSED long STRK-USDT okx [SMC-BOS] R=+3.0
+2026-12-31 02:59:48 CLOSED short BTC-USDT kucoin [SMC-CHoCH] R=-1.0
+2026-12-31 02:59:48 paper: 629 closed, win 23%, total -56.5R, 5 open | A+ only: 17 trades, +0.7R
