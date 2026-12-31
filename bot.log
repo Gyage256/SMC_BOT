@@ -2008,3 +2008,10 @@
 2026-12-31 10:33:30 [binance] no data (network/geo-block?)
 2026-12-31 10:33:31 CLOSED short HYPE-USDT okx [SUPPLY] R=-1.0
 2026-12-31 10:33:31 paper: 630 closed, win 23%, total -57.5R, 6 open | A+ only: 17 trades, +0.7R
+2026-12-31 18:08:48 bot started (paper mode, no real orders)
+2026-12-31 18:09:22 SIGNAL LONG DOGE_USDT gate 1h [SMC-BOS] entry 0.04604 SL 0.0455736 TP 0.0474391
+2026-12-31 18:09:29 [bybit] no data (network/geo-block?)
+2026-12-31 18:09:36 [binance] no data (network/geo-block?)
+2026-12-31 18:09:37 CLOSED short XRP-USDT okx [PA] R=-1.0
+2026-12-31 18:09:37 CLOSED short BTC-USDT kucoin [SMC-BOS+SUPPLY] R=-1.0
+2026-12-31 18:09:37 paper: 632 closed, win 23%, total -59.5R, 5 open | A+ only: 18 trades, -0.3R
