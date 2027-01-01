@@ -2022,3 +2022,12 @@
 2026-12-31 23:36:16 CLOSED long ETH-USDT okx [PA] R=+0.185
 2026-12-31 23:36:17 CLOSED long ZEC-USDT okx [SMC-BOS] R=+0.771
 2026-12-31 23:36:18 paper: 634 closed, win 23%, total -58.5R, 4 open | A+ only: 18 trades, -0.3R
+2027-01-01 04:00:23 bot started (paper mode, no real orders)
+2027-01-01 04:00:28 SIGNAL SHORT HYPE-USDT okx 15m [PA] entry 70.24 SL 70.3595 TP 69.8815
+2027-01-01 04:00:29 SIGNAL SHORT NEAR-USDT okx 1h [SMC-BOS] entry 2.5 SL 2.54846 TP 2.35461
+2027-01-01 04:00:38 SIGNAL SHORT SOL-USDT kucoin 15m [PA] entry 60.13 SL 60.2446 TP 59.7863
+2027-01-01 04:00:43 SIGNAL SHORT TAO-USDT kucoin 1h [PA] entry 163.81 SL 165.565 TP 158.544
+2027-01-01 04:01:07 [bybit] no data (network/geo-block?)
+2027-01-01 04:01:13 [binance] no data (network/geo-block?)
+2027-01-01 04:01:14 CLOSED short XRP_USDT gate [PA] R=-1.0
+2027-01-01 04:01:14 paper: 635 closed, win 23%, total -59.5R, 7 open | A+ only: 18 trades, -0.3R
