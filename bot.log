@@ -2055,3 +2055,16 @@
 2027-01-01 20:34:39 CLOSED long TAO-USDT kucoin [DEMAND] R=-1.0
 2027-01-01 20:34:39 CLOSED short BNB_USDT gate [PA] R=-1.0
 2027-01-01 20:34:40 paper: 643 closed, win 23%, total -63.5R, 7 open | A+ only: 18 trades, -0.3R
+2027-01-02 01:38:22 bot started (paper mode, no real orders)
+2027-01-02 01:38:41 SIGNAL SHORT PIEVERSE-USDT kucoin 1h [PA] entry 4.22 SL 4.40538 TP 3.66387
+2027-01-02 01:39:00 SIGNAL LONG MAGMA_USDT gate 15m [PA] entry 3.4976 SL 3.41264 TP 3.75248
+2027-01-02 01:39:03 SIGNAL LONG SKYAI_USDT gate 1h [PA] entry 0.01906 SL 0.0174939 TP 0.0237584
+2027-01-02 01:39:10 [bybit] no data (network/geo-block?)
+2027-01-02 01:39:17 [binance] no data (network/geo-block?)
+2027-01-02 01:39:17 CLOSED long BANANA-USDT okx [DEMAND] R=+3.0
+2027-01-02 01:39:17 CLOSED long DOGE_USDT gate [SMC-BOS] R=-1.0
+2027-01-02 01:39:17 CLOSED short STRK-USDT okx [PA] R=+3.0
+2027-01-02 01:39:18 CLOSED long STRK-USDT okx [PA] R=-1.0
+2027-01-02 01:39:18 CLOSED long PIEVERSE-USDT kucoin [DEMAND] R=-1.0
+2027-01-02 01:39:18 CLOSED long SHIB-USDT kucoin [PA] R=-1.0
+2027-01-02 01:39:19 paper: 649 closed, win 23%, total -61.5R, 4 open | A+ only: 18 trades, -0.3R
