@@ -2068,3 +2068,12 @@
 2027-01-02 01:39:18 CLOSED long PIEVERSE-USDT kucoin [DEMAND] R=-1.0
 2027-01-02 01:39:18 CLOSED long SHIB-USDT kucoin [PA] R=-1.0
 2027-01-02 01:39:19 paper: 649 closed, win 23%, total -61.5R, 4 open | A+ only: 18 trades, -0.3R
+2027-01-02 08:30:13 bot started (paper mode, no real orders)
+2027-01-02 08:30:29 SIGNAL LONG PIEVERSE-USDT kucoin 15m [PA] entry 4.2943 SL 4.27054 TP 4.36557
+2027-01-02 08:30:41 SIGNAL SHORT NEAR_USDT gate 1h [PA] entry 2.454 SL 2.48074 TP 2.37379
+2027-01-02 08:30:46 SIGNAL SHORT PEPE_USDT gate 1h [SMC-BOS] entry 3.371e-06 SL 3.47651e-06 TP 3.05446e-06
+2027-01-02 08:30:55 [bybit] no data (network/geo-block?)
+2027-01-02 08:31:02 [binance] no data (network/geo-block?)
+2027-01-02 08:31:03 CLOSED long MAGMA_USDT gate [PA] R=-1.0
+2027-01-02 08:31:03 CLOSED long SKYAI_USDT gate [PA] R=-1.0
+2027-01-02 08:31:03 paper: 651 closed, win 23%, total -63.5R, 5 open | A+ only: 18 trades, -0.3R
